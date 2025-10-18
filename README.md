@@ -88,7 +88,7 @@ lib/
 1. **Clone the repository**
 ```
 
-git clone https://github.com/yourusername/profile_explorer.git
+git clone https://github.com/Pawan-bari/Flutter_profile_app.git
 cd profile_explorer
 
 ```
@@ -170,7 +170,7 @@ shimmer: ^3.0.0               \# Loading animation
 ## 🎨 Design
 
 The app features a modern, clean design with:
-- **Dark theme** for home screen with gradient overlays
+- **White theme** for home screen with gradient overlays
 - **White cards** with rounded corners and notched design
 - **Smooth animations** including Hero transitions
 - **High-quality images** with proper caching
@@ -190,13 +190,7 @@ The app features a modern, clean design with:
 - `location.country` - User's country
 - `email` - Unique identifier
 
-## 📸 Screenshots
 
-### Home Screen
-<img src="screenshots/home_screen.png" width="300">
-
-### Profile Detail Screen
-<img src="screenshots/profile_detail.png" width="300">
 
 ## ✨ Key Features Implementation
 
@@ -315,9 +309,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+**Pawan Bari**
+- GitHub: [@Pawan-bari](https://github.com/Pawan-bari)
 
 ## 🙏 Acknowledgments
 
@@ -354,4 +347,5 @@ For questions or issues, please:
 
 **Made with ❤️ using Flutter**
 ```
+
 
